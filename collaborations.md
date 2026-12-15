@@ -33,7 +33,7 @@ description: "Collaborative projects and public-facing work by Aakash Solanki: s
 
 <article class="project">
   <h2><a href="/libraries/">Democracies and Libraries</a></h2>
-  <p>An ongoing inquiry into libraries as sites of democratic encounter — anchored empirically in a primer on what India spends on its public libraries, with an interactive state-by-state dashboard, and conceptually in a Dewey&ndash;Ambedkar frame of democracy as <em>associated living</em>. Developed alongside research and advocacy with the Free Libraries Network, India and South Asia.</p>
+  <p>Why India barely funds its public libraries, who gets locked out of the ones that exist, and what a free, tax-funded reading commons would take. Grounded in Ambedkar&rsquo;s idea of democracy as <em>associated living</em>, and part of Right to Read.</p>
 </article>
 
 <article class="project">
