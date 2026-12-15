@@ -14,7 +14,7 @@ trap 'rm -rf "$SRC"' EXIT
 git ls-files -z | tar --null -T - -cf - | tar -xf - -C "$SRC"
 bundle exec jekyll build -q -s "$SRC" -d _site
 GEM_HOME=.venv/proofer GEM_PATH=.venv/proofer .venv/proofer/bin/htmlproofer ./_site \
-  --disable-external --ignore-empty-alt --ignore-urls "/^\/freelibraries4all/" >/dev/null \
+  --disable-external --ignore-empty-alt >/dev/null \
   || fail "htmlproofer"
 
 # Talks come from _data/talks.yml: every title there renders on /talks/, newest three on the homepage.
@@ -38,7 +38,7 @@ for pat in 'class="kicker"' 'stupa-coda' 'class="ornament"' 'class="num"' 'class
 done
 
 # Retired content.
-for pat in 'Governance after Planning' 'diagrams/dashboard.svg' 'diagrams/coverage.svg' 'PhD Candidate' 'Pedagogical Philosophy' 'Instructional Practice' 'available on request'; do
+for pat in 'Governance after Planning' 'diagrams/dashboard.svg' 'diagrams/coverage.svg' 'PhD Candidate' 'Pedagogical Philosophy' 'Instructional Practice' 'available on request' 'freelibraries4all'; do
   hit=$(grep -rl --include="*.html" -- "$pat" _site | head -1 || true)
   [ -z "$hit" ] || fail "'$pat' still in $hit"
 done
